@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "repo": {
+    "name": "AROKI Connectors",
+    "description": "Eigene Connector-Sammlung für AROKI (Aniworld & mehr).",
+    "version": "1.0.0",
+    "maintainer": "ayoubDJAZAIR",
+    "updated": "2025-01-01T00:00:00Z"
+  },
+  "connectors": [
+    {
+      "id": "aniworld",
+      "name": "Aniworld",
+      "version": "1.0.0",
+      "description": "Deutscher Anime-Streaming-Connector für aniworld.to (Sub & Dub).",
+      "language": "de",
+      "type": "anime",
+      "nsfw": false,
+      "icon": "https://aniworld.to/favicon.ico",
+      "baseUrl": "https://aniworld.to",
+      "script": "connectors/aniworld/scraper.js",
+      "manifest": "connectors/aniworld/manifest.json",
+      "urls": {
+        "search":   "https://aniworld.to/search?q={query}",
+        "popular":  "https://aniworld.to/animes",
+        "series":   "https://aniworld.to/anime/stream/{slug}",
+        "season":   "https://aniworld.to/anime/stream/{slug}/staffel-{season}",
+        "episode":  "https://aniworld.to/anime/stream/{slug}/staffel-{season}/episode-{episode}",
+        "redirect": "https://aniworld.to/redirect/{id}"
+      },
+      "languages": {
+        "1": "Deutsch (Dub)",
+        "2": "Englisch (Sub)",
+        "3": "Deutsch (Sub)"
+      },
+      "headers": {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36",
+        "Referer": "https://aniworld.to/"
+      },
+      "requiresReferer": true,
+      "supports": {
+        "search": true,
+        "popular": true,
+        "latest": false,
+        "dub": true,
+        "sub": true,
+        "download": false
+      }
+    }
+  ]
+}
