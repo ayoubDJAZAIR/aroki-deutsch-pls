@@ -1,0 +1,9 @@
+{
+  "id": "aniworld",
+  "name": "Aniworld",
+  "version": "1.0.0",
+  "language": "de",
+  "type": "anime",
+  "baseUrl": "https://aniworld.to",
+  "script": "scraper.js"
+}
